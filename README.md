@@ -1,2 +1,2 @@
-# beep
-A personalized daily briefing for news, culture, music and discovery.
+# Beep v0.6
+Upload index.html, scripts/update_news.py and .github/workflows/news.yml to the existing main branch. In Settings > Pages, select GitHub Actions as Source. In Actions > Update Beep news > Run workflow, select main. The workflow fetches public RSS feeds and deploys index.html and news.json every three hours. No API key required. Publisher images may fail or require permission; verify reuse rights before public distribution. Failed feed runs leave the last successful deployment online. News ranking is recency and category balance, not measured virality. Vocabulary and history retain the existing implementation. No generated editorial takes are included for live stories.
